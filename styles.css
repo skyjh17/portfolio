@@ -1590,10 +1590,16 @@ em {
     align-items: start;
     gap: 24px;
   }
+
+  .contact-email {
+    font-size: 0;
+  }
   .email-placeholder,
   .email-link {
-    font-size: 1.35rem;
+    font-size: 0;
+    color: transparent;
   }
+
   .contact-note {
     font-size: 0.8125rem;
   }

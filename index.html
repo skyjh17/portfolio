@@ -845,16 +845,19 @@
           ><span class="contact-spark" aria-hidden="true">✳</span>
         </h2>
         <div class="contact-bottom">
-          <!-- data-email에 실제 주소를 넣으면 JS가 mailto와 복사 버튼을 활성화합니다.
-               JS 없이도 동작하도록 #email-link의 href와 표시 주소도 함께 바꿔주세요. -->
-          <div class="contact-email" data-email="">
+          <div class="contact-email" data-email="skyjh17@naver.com">
             <span class="contact-label" lang="en">GET IN TOUCH</span>
-            <a id="email-link" class="email-link" hidden></a>
+            <a
+              id="email-link"
+              class="email-link"
+              href="mailto:skyjh17@naver.com"
+              hidden
+            ></a>
             <span id="email-placeholder" class="email-placeholder"
               >연락처 준비 중</span
             >
-            <button class="copy-button" id="copy-email" type="button" hidden>
-              이메일 복사<span aria-hidden="true">＋</span>
+            <button class="copy-button" id="copy-email" type="button">
+              연락처 복사<span aria-hidden="true">＋</span>
             </button>
             <p
               class="copy-status"
@@ -868,11 +871,6 @@
             <p>
               다양한 환경에서 쌓은 경험을<br />새로운 프로젝트로 이어갑니다.
             </p>
-            <!-- <a class="text-link" href="http://jjong518.dothome.co.kr/"
-              >이전 포트폴리오 보기<span class="link-mark" aria-hidden="true"
-                >＋</span
-              ></a
-            > -->
           </div>
         </div>
       </section>
