@@ -28,6 +28,8 @@ npm run dev -- --host 127.0.0.1
 
 배포 성공 여부와 실제 접속 주소는 저장소의 Pages 설정과 Actions 결과에서 확인합니다.
 
+배포할 때 CSS 내용의 SHA-256 앞 12자리를 파일명에 붙이고 HTML 참조를 변경합니다. 예를 들어 `styles.3d3de8fbad7d.css`처럼 저장되어, CSS가 바뀌면 브라우저도 새 주소에서 불러옵니다. 로컬에서는 기존 `styles.css`를 그대로 사용합니다.
+
 설정은 [GitHub 공식 배포 안내](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)를 따릅니다. 무료 계정에서 GitHub Pages를 사용하는 경우 공개 저장소를 사용합니다.
 
 ## 반영한 자료와 출처

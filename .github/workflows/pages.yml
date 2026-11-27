@@ -30,6 +30,9 @@ jobs:
           mkdir _site
           cp index.html styles.css script.js _site/
           cp -R assets _site/assets
+          portfolio_css_hash=$(sha256sum styles.css | cut -c 1-12)
+          cp styles.css "_site/styles.${portfolio_css_hash}.css"
+          sed -i "s|href=\"./styles.css\"|href=\"./styles.${portfolio_css_hash}.css\"|" _site/index.html
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
