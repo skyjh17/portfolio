@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f0ec" />
+    <meta
+      name="description"
+      content="웹 퍼블리셔 박윤미의 포트폴리오. 금융 앱, 커머스, 기업 웹사이트의 구축·개편·운영 경험과 웹표준·웹접근성 기반의 프로젝트를 소개합니다."
+    />
+    <title>박윤미 · Web Publisher Portfolio</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="./assets/Anton-Regular.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+
+    <header class="site-header">
+      <div class="header-inner container">
+        <a class="brand" href="#top" aria-label="pf. 박윤미 포트폴리오 첫 화면">
+          <span class="brand-symbol" aria-hidden="true">p<span>f</span>.</span>
+          <!-- <span class="brand-name">박윤미</span> -->
+        </a>
+        <nav class="main-nav" aria-label="주요 메뉴">
+          <a href="#work" lang="en">Work</a>
+          <a href="#about" lang="en">About</a>
+          <a class="nav-contact" href="#contact" lang="en">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner container">
+          <div class="hero-eyebrow">
+            <span lang="en">PARK YOON MI · WEB PUBLISHER</span>
+            <span class="hero-edition" lang="en">CRAFTED WITH CARE</span>
+          </div>
+          <div class="hero-heading-wrap">
+            <h1 id="hero-title" class="hero-title" lang="en">
+              <span>WEB</span
+              ><span class="hero-title-accent"
+                >PUBLISHER<span class="title-period">.</span></span
+              >
+            </h1>
+          </div>
+          <div class="hero-bottom">
+            <p class="hero-statement">
+              구조는 탄탄하게,<br />
+              경험은 <span>섬세하게.</span>
+            </p>
+            <div class="hero-intro">
+              <p>
+                웹 퍼블리셔 박윤미입니다.<br />금융·커머스·기업 웹의 경험을
+                만듭니다.
+              </p>
+              <a class="text-link button-link" href="#work"
+                >작업물 살펴보기<span class="link-mark" aria-hidden="true"
+                  >＋</span
+                ></a
+              >
+            </div>
+          </div>
+          <div class="hero-snapshots" aria-hidden="true">
+            <div class="hero-snapshot snapshot-left">
+              <img
+                src="./assets/apmall.png"
+                width="500"
+                height="400"
+                alt=""
+                decoding="async"
+              />
+              <span lang="en">DESIGN TO CODE</span>
+            </div>
+            <div class="hero-snapshot snapshot-right">
+              <img
+                src="./assets/hana-my.png"
+                width="850"
+                height="816"
+                alt=""
+                decoding="async"
+              />
+              <span lang="en">MADE FOR PEOPLE</span>
+            </div>
+            <div class="hero-sticker">
+              <svg class="asterisk" viewBox="0 0 160 160" fill="none">
+                <path
+                  d="M80 5v150M5 80h150M27 27l106 106M27 133 133 27"
+                  stroke="currentColor"
+                  stroke-width="24"
+                />
+              </svg>
+              <span lang="en">IDEAS INTO<br />EXPERIENCES</span>
+            </div>
+          </div>
+        </div>
+        <div class="ribbon-region">
+          <p class="visually-hidden ribbon-copy" lang="en">
+            WEB STANDARDS · ACCESSIBILITY · RESPONSIVE WEB · INTERACTION
+          </p>
+          <div class="hero-footnote">
+            <div class="ribbon-track" aria-hidden="true">
+              <div class="ribbon-group" lang="en">
+                <span>WEB STANDARDS</span
+                ><span class="ribbon-separator">✳</span>
+                <span>ACCESSIBILITY</span
+                ><span class="ribbon-separator">✳</span>
+                <span>RESPONSIVE WEB</span
+                ><span class="ribbon-separator">✳</span> <span>INTERACTION</span
+                ><span class="ribbon-separator">✳</span>
+              </div>
+              <div class="ribbon-group" lang="en">
+                <span>WEB STANDARDS</span
+                ><span class="ribbon-separator">✳</span>
+                <span>ACCESSIBILITY</span
+                ><span class="ribbon-separator">✳</span>
+                <span>RESPONSIVE WEB</span
+                ><span class="ribbon-separator">✳</span> <span>INTERACTION</span
+                ><span class="ribbon-separator">✳</span>
+              </div>
+            </div>
+          </div>
+          <div class="ribbon-controls container">
+            <button
+              id="ribbon-toggle"
+              class="ribbon-toggle"
+              type="button"
+              aria-pressed="false"
+              hidden
+            >
+              <span class="ribbon-toggle-icon" aria-hidden="true"></span>
+              <span id="ribbon-toggle-text">띠 일시정지</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="work-section container page-section"
+        id="work"
+        aria-labelledby="work-title"
+      >
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow" lang="en">A SELECTION OF MY WORK</p>
+            <h2 id="work-title" lang="en">Selected <em>work.</em></h2>
+          </div>
+          <p class="section-caption">
+            화면 너머의 고민까지.<br />작업과 구현 과정을 소개합니다.
+          </p>
+        </div>
+        <p class="content-notice">
+          금융 앱, 커머스, 웹접근성 분야의 대표 참여 프로젝트입니다. 이미지는
+          기존 포트폴리오에 등록된 작업 화면입니다.
+        </p>
+
+        <!-- 프로젝트별 사실과 이미지는 기존 포트폴리오에서 확인한 기록만 반영합니다. -->
+        <article
+          class="project"
+          id="work-hana-bank"
+          aria-labelledby="project-a-title"
+        >
+          <div class="project-visual visual-brand">
+            <div class="visual-topline">
+              <span lang="en">HANA BANK</span><span lang="en">APP</span>
+            </div>
+            <img
+              src="./assets/hana-my.png"
+              width="850"
+              height="816"
+              alt="하나은행 마이데이터 App 작업 화면. 자산 현황과 자산관리 콘텐츠가 표시된 모바일 화면."
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="visual-caption">기존 포트폴리오 등록 화면</span>
+          </div>
+          <div class="project-body">
+            <span class="project-category" lang="en">FINANCIAL EXPERIENCE</span>
+            <h3 id="project-a-title">하나은행<br />자산관리 · 마이데이터</h3>
+            <p class="project-summary">
+              하나은행 마이데이터 서비스를 자산관리 중심으로 개편한 App
+              프로젝트에 참여했습니다.
+            </p>
+            <dl class="project-meta">
+              <div>
+                <dt>기간</dt>
+                <dd>2023.11 — 2024.06</dd>
+              </div>
+              <div>
+                <dt>프로젝트 유형</dt>
+                <dd>자산관리 중심 서비스 개편</dd>
+              </div>
+              <div>
+                <dt>환경</dt>
+                <dd lang="en">App</dd>
+              </div>
+            </dl>
+            <div class="project-detail">
+              <h4>프로젝트 개요</h4>
+              <p>
+                금융 서비스 구축·고도화 경험 중 자산관리와 마이데이터 영역의
+                개편 작업입니다.
+              </p>
+            </div>
+            <div class="project-detail">
+              <h4>작업 화면</h4>
+              <p>
+                자산 현황과 자산관리 콘텐츠를 담은 App 화면입니다. 기존
+                포트폴리오에 공개된 이미지를 사용했습니다.
+              </p>
+            </div>
+            <p class="project-link-note">
+              App 프로젝트로, 별도의 공개 웹 주소는 제공되지 않았습니다.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="project project-reverse"
+          id="work-apmall"
+          aria-labelledby="project-b-title"
+        >
+          <div class="project-visual visual-store">
+            <div class="visual-topline">
+              <span lang="en">APMALL</span
+              ><span lang="en">MOBILE WEB + PC</span>
+            </div>
+            <img
+              src="./assets/apmall.png"
+              width="500"
+              height="400"
+              alt="아모레퍼시픽몰 APmall의 모바일 쇼핑 화면. 보라색 헤더와 검색창, 상품 메뉴 및 선물세트 기획전이 표시되어 있습니다."
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="visual-caption">기존 포트폴리오 등록 화면</span>
+          </div>
+          <div class="project-body">
+            <span class="project-category" lang="en">DIGITAL STOREFRONT</span>
+            <h3 id="project-b-title">
+              아모레퍼시픽몰<br />모바일 웹 · PC 구축
+            </h3>
+            <p class="project-summary">
+              아모레퍼시픽몰(APmall)의 모바일 웹과 PC 구축 프로젝트에
+              참여했습니다.
+            </p>
+            <dl class="project-meta">
+              <div>
+                <dt>기간</dt>
+                <dd>2018.07 — 2018.12</dd>
+              </div>
+              <div>
+                <dt>프로젝트 유형</dt>
+                <dd>커머스 사이트 구축</dd>
+              </div>
+              <div>
+                <dt>환경</dt>
+                <dd lang="en">Mobile Web / PC</dd>
+              </div>
+            </dl>
+            <div class="project-detail">
+              <h4>프로젝트 개요</h4>
+              <p>
+                모바일 웹과 PC 환경을 대상으로 진행한 아모레퍼시픽몰 구축
+                프로젝트입니다.
+              </p>
+            </div>
+            <div class="project-detail">
+              <h4>작업 화면</h4>
+              <p>
+                기존 포트폴리오에 등록된 모바일 쇼핑 화면입니다. 현재 운영
+                사이트는 등록 이미지와 다를 수 있습니다.
+              </p>
+            </div>
+            <a
+              class="text-link project-site-link"
+              href="https://www.amoremall.com/kr/ko/display/main"
+              >APmall 사이트 보기<span class="link-mark" aria-hidden="true"
+                >＋</span
+              ></a
+            >
+          </div>
+        </article>
+
+        <article
+          class="project"
+          id="work-hana-card"
+          aria-labelledby="project-c-title"
+        >
+          <div class="project-visual visual-service">
+            <div class="visual-topline">
+              <span lang="en">HANA CARD</span><span lang="en">PC WEB</span>
+            </div>
+            <img
+              src="./assets/hana-open-korean.png"
+              width="500"
+              height="400"
+              alt="하나카드 오픈웹 국문 개인 사이트의 PC 화면. 주요 금융 메뉴, 카드 소개와 서비스 바로가기가 표시되어 있습니다."
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="visual-caption">기존 포트폴리오 등록 화면</span>
+          </div>
+          <div class="project-body">
+            <span class="project-category" lang="en">ACCESSIBLE WEB</span>
+            <h3 id="project-c-title">하나카드<br />오픈웹 국문 개인 사이트</h3>
+            <p class="project-summary">
+              하나카드 오픈웹 국문 개인 사이트 구축 프로젝트에 참여했습니다.
+            </p>
+            <dl class="project-meta">
+              <div>
+                <dt>기간</dt>
+                <dd>2016.01 — 2016.04</dd>
+              </div>
+              <div>
+                <dt>프로젝트 유형</dt>
+                <dd>오픈웹 구축</dd>
+              </div>
+              <div>
+                <dt>환경</dt>
+                <dd lang="en">PC Web</dd>
+              </div>
+            </dl>
+            <div class="project-detail">
+              <h4>웹접근성</h4>
+              <p>
+                기존 포트폴리오에 접근성마크 획득 이력이 기록된 프로젝트입니다.
+              </p>
+            </div>
+            <div class="project-detail">
+              <h4>작업 화면</h4>
+              <p>
+                카드와 금융 서비스를 제공하는 국문 개인 사이트의 PC 화면을
+                소개합니다.
+              </p>
+            </div>
+            <p class="project-link-note">
+              해당 구축 프로젝트의 별도 공개 주소는 제공되지 않았습니다.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section
+        class="about-section page-section"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow" lang="en">THE PERSON BEHIND THE PIXELS</p>
+              <h2 id="about-title" lang="en">A little <em>about me.</em></h2>
+            </div>
+            <span class="section-side-label" lang="en"
+              >THOUGHTFUL CODE,<br />MEANINGFUL EXPERIENCES.</span
+            >
+          </div>
+          <div class="about-grid">
+            <div class="about-intro reveal">
+              <div class="about-art" aria-hidden="true">
+                <span>{</span
+                ><svg viewBox="0 0 100 100" fill="none">
+                  <path
+                    d="M50 4v92M4 50h92M17.5 17.5l65 65M17.5 82.5l65-65"
+                    stroke="currentColor"
+                    stroke-width="15"
+                  /></svg
+                ><span>}</span>
+              </div>
+              <h3>기본에 충실하게.<br />디테일은 섬세하게.</h3>
+              <p>
+                금융 앱과 커머스, 기업 웹사이트의<br class="desktop-break" />
+                구축·개편·운영을 경험한<br class="desktop-break" />
+                웹 퍼블리셔 박윤미입니다.
+              </p>
+              <p class="about-description">
+                웹표준과 웹접근성을 바탕으로<br class="desktop-break" />
+                PC와 모바일, 반응형 환경을 다룹니다.
+              </p>
+            </div>
+            <div class="about-information reveal">
+              <div class="info-block">
+                <h3 lang="en">What I work with</h3>
+                <p class="info-intro">마크업부터 인터랙션, 디자인 도구까지.</p>
+                <div class="skill-row">
+                  <span lang="en">HTML5 · CSS3</span>
+                  <p>웹표준 · 웹접근성 · 반응형 웹</p>
+                </div>
+                <div class="skill-row">
+                  <span lang="en">JavaScript · jQuery</span>
+                  <p>웹 화면의 인터랙션을 위한 스크립트</p>
+                </div>
+                <div class="skill-row">
+                  <span lang="en">Photoshop · Figma</span>
+                  <p>화면 디자인 도구</p>
+                </div>
+              </div>
+              <div class="info-block experience-block">
+                <h3 lang="en">Education</h3>
+                <div class="experience-placeholder">
+                  <span class="experience-line" aria-hidden="true"></span>
+                  <div>
+                    <p>한국직업전문학교</p>
+                    <span>웹표준 / 접근성 전문가 과정 수료</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="career-archive"
+            aria-labelledby="career-title"
+            role="group"
+          >
+            <div class="career-heading reveal">
+              <div>
+                <p class="eyebrow" lang="en">A RECORD OF THE JOURNEY</p>
+                <h3 id="career-title" lang="en">More experience.</h3>
+              </div>
+              <span lang="en">2009 — 2025</span>
+            </div>
+            <p class="career-intro">
+              대표작 외의 구축·개편·운영 이력입니다. 다양한 서비스와 환경에서
+              쌓아온 경험을 소개합니다.
+            </p>
+          <div class="career-chapters">
+            <div class="career-chapter" role="group" aria-labelledby="career-range-2020">
+              <h4 class="career-chapter-title" id="career-range-2020"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z M14 3v5h4 M9 12h6 M9 16h4" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" /></svg><span lang="en">2020 — 2025</span></h4>
+              <ol class="career-list" start="1">
+                <li>
+                  <span class="career-period">2025.08 — 2025.12</span>
+                  <div><h5>하나은행</h5><p>하나EZ 플랫폼 개편(App)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2024.06 — 2024.08</span>
+                  <div><h5>하나은행</h5><p>베트남 비대면 본인인증 (Mobile Web)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2023.02 — 2023.07</span>
+                  <div><h5>하나은행</h5><p>퇴직연금 사용성 개선 (App)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2022.06 — 2023.01</span>
+                  <div><h5>하나은행</h5><p>하나원큐 결제 콘텐츠 및 서비스 고도화 (App)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2022.02 — 2022.06</span>
+                  <div><h5>하나은행</h5><p>법인 비대면 고도화 (App/PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2021.11 — 2022.01</span>
+                  <div><h5>삼성카드</h5><p>디지털 UI 구조개선 구축(App/PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2021.06 — 2021.08</span>
+                  <div><h5>하나은행</h5><p>마이브랜치 고도화(App/PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2021.02 — 2021.05</span>
+                  <div><h5>하나은행</h5><p>아이부자 App 구축</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2020.11 — 2020.12</span>
+                  <div><h5>빅히트엔터테인먼트</h5><p>구성원 App 구축 (Admin/PC Web)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2020.08 — 2020.10</span>
+                  <div><h5>신한카드</h5><p>비대면 전자문서 시스템 구축 (App/PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2020.06 — 2020.08</span>
+                  <div><h5>Hmall</h5><p>리뉴얼 구축 (Mobile Web/PC)</p></div>
+                </li>
+              </ol>
+            </div>
+            <div class="career-chapter" role="group" aria-labelledby="career-range-2015">
+              <h4 class="career-chapter-title" id="career-range-2015"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z M14 3v5h4 M9 12h6 M9 16h4" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" /></svg><span lang="en">2015 — 2019</span></h4>
+              <ol class="career-list" start="12">
+                <li>
+                  <span class="career-period">2019.10 — 2019.12</span>
+                  <div><h5>하나은행</h5><p>비대면 서비스 구축 (Mobile Web)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2019.03 — 2019.08</span>
+                  <div><h5>현대커머셜</h5><p>GO트럭 파이낸스 구축 (App/PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2018.04 — 2018.05</span>
+                  <div><h5>신라인터넷면세점</h5><p>영문 사이트 구축(PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2017.11 — 2018.03</span>
+                  <div><h5>SK Stoa</h5><p>모바일 고도화 (App)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2017.04 — 2017.08</span>
+                  <div><h5>캐논</h5><p>이스토어 리뉴얼 (Mobile Web/PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2016.10 — 2017.04</span>
+                  <div><h5>신라인터넷면세점</h5><p>UI/UX개선 - 메인 리뉴얼 (App/PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2016.07 — 2016.10</span>
+                  <div><h5>삼성SDS</h5><p>타이젠 스토어 Seller Office 운영 (App/PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2016.05 — 2016.07</span>
+                  <div><h5>하나카드</h5><p>오픈웹 영문 개인/기업 구축 (PC/접근성 작업)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2015.09 — 2015.12</span>
+                  <div><h5>하나카드</h5><p>VIP 마이크로사이트 구축 (PC/접근성 작업)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2015.07 — 2015.08</span>
+                  <div><h5>삼성</h5><p>테마스토어 테마 및 배너 (PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2015.07 — 2015.08</span>
+                  <div><h5>3D 프린터</h5><p>반응형 사이트 구축 (반응형)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2015.01 — 2015.07</span>
+                  <div><h5>하나/외환카드</h5><p>통합구축(day2) (PC/접근성 작업)</p></div>
+                </li>
+              </ol>
+            </div>
+            <div class="career-chapter" role="group" aria-labelledby="career-range-2013">
+              <h4 class="career-chapter-title" id="career-range-2013"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z M14 3v5h4 M9 12h6 M9 16h4" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" /></svg><span lang="en">2013 — 2014</span></h4>
+              <ol class="career-list" start="24">
+                <li>
+                  <span class="career-period">2014.11 — 2014.12</span>
+                  <div><h5>삼성SDS</h5><p>타이젠 스토어 운영 (반응형)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2014.05 — 2014.11</span>
+                  <div><h5>한국암웨이</h5><p>DIM 웹 통합 운영 (PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.11 — 2014.04</span>
+                  <div><h5>한솔그룹사</h5><p>접근성 작업 및 리뉴얼 (PC) · 한솔제지, 한솔라이팅, 한솔인티큐브, 한솔CSN</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.10</span>
+                  <div><h5>feten</h5><p>사이트 구축 (PC/접근성 작업)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.09 — 2013.10</span>
+                  <div><h5>세명대학교</h5><p>사이트 구축 (PC/접근성 작업)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.08 — 2013.09</span>
+                  <div><h5>동국대</h5><p>전산원 사이트 구축 (PC/접근성 작업)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.07 — 2013.08</span>
+                  <div><h5>Tpay</h5><p>웹사이트 구축 (PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.07 — 2013.08</span>
+                  <div><h5>kt skylife</h5><p>기업 사이트 구축 (반응형/접근성 작업)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.05 — 2013.07</span>
+                  <div><h5>LG 유플러스</h5><p>접근성 개선 작업 (PC/접근성마크 획득)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.04</span>
+                  <div><h5>옥션</h5><p>패밀리 세일 웹사이트 구축 (PC)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.03 — 2013.04</span>
+                  <div><h5>삼성중공업</h5><p>사이트 구축 (PC/접근성 마크 획득)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.03 — 2013.04</span>
+                  <div><h5>삼성중공업</h5><p>전기전자사업부 사이트 구축 (PC/접근성마크 획득)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.03</span>
+                  <div><h5>KT올레</h5><p>스마트꽃집 모바일웹 구축</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.02 — 2013.04</span>
+                  <div><h5>KT</h5><p>사이트 구축 (반응형/접근성마크 획득)</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2013.02 — 2013.03</span>
+                  <div><h5>아주대학교</h5><p>경영대학원 원우회 사이트 구축 (Mobile Web/PC)</p></div>
+                </li>
+              </ol>
+            </div>
+            <div class="career-chapter" role="group" aria-labelledby="career-range-2009">
+              <h4 class="career-chapter-title" id="career-range-2009"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h8l4 4v14H6V3Z M14 3v5h4 M9 12h6 M9 16h4" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" /></svg><span lang="en">2009 — 2012</span></h4>
+              <ol class="career-list" start="39">
+                <li>
+                  <span class="career-period">2011.12 — 2012.04</span>
+                  <div><h5>연예인 쇼핑몰</h5><p>디자인 및 코딩</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2011.04 — 2011.12</span>
+                  <div><h5>비비드콩</h5><p>쇼핑몰 디자인 및 코딩</p></div>
+                </li>
+                <li>
+                  <span class="career-period">2009.08 — 2011.04</span>
+                  <div><h5>쉬즈굿닷컴</h5><p>쇼핑몰 디자인 및 유지보수</p></div>
+                </li>
+              </ol>
+            </div>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="contact-section container page-section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="contact-top reveal">
+          <p class="eyebrow" lang="en">HAVE SOMETHING IN MIND?</p>
+          <p>좋은 웹 경험을 만드는 일,<br />함께 이야기 나누고 싶습니다.</p>
+        </div>
+        <h2 id="contact-title" class="contact-title reveal" lang="en">
+          Let’s work<br /><em>together.</em
+          ><span class="contact-spark" aria-hidden="true">✳</span>
+        </h2>
+        <div class="contact-bottom">
+          <!-- data-email에 실제 주소를 넣으면 JS가 mailto와 복사 버튼을 활성화합니다.
+               JS 없이도 동작하도록 #email-link의 href와 표시 주소도 함께 바꿔주세요. -->
+          <div class="contact-email" data-email="">
+            <span class="contact-label" lang="en">GET IN TOUCH</span>
+            <a id="email-link" class="email-link" hidden></a>
+            <span id="email-placeholder" class="email-placeholder"
+              >연락처 준비 중</span
+            >
+            <button class="copy-button" id="copy-email" type="button" hidden>
+              이메일 복사<span aria-hidden="true">＋</span>
+            </button>
+            <p
+              class="copy-status"
+              id="copy-status"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            ></p>
+          </div>
+          <div class="contact-note">
+            <p>
+              다양한 환경에서 쌓은 경험을<br />새로운 프로젝트로 이어갑니다.
+            </p>
+            <a class="text-link" href="http://jjong518.dothome.co.kr/"
+              >이전 포트폴리오 보기<span class="link-mark" aria-hidden="true"
+                >＋</span
+              ></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <span
+        ><span lang="en"
+          >© <span id="current-year">2026</span> PARK YOON MI</span
+        ></span
+      ><span class="footer-message" lang="en">BUILT WITH INTENTION.</span
+      ><a href="#top">맨 위로<span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
