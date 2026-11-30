@@ -33,6 +33,9 @@ jobs:
           portfolio_css_hash=$(sha256sum styles.css | cut -c 1-12)
           cp styles.css "_site/styles.${portfolio_css_hash}.css"
           sed -i "s|href=\"./styles.css\"|href=\"./styles.${portfolio_css_hash}.css\"|" _site/index.html
+          portfolio_js_hash=$(sha256sum script.js | cut -c 1-12)
+          cp script.js "_site/script.${portfolio_js_hash}.js"
+          sed -i "s|src=\"./script.js\"|src=\"./script.${portfolio_js_hash}.js\"|" _site/index.html
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:

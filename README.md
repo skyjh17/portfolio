@@ -28,7 +28,7 @@ npm run dev -- --host 127.0.0.1
 
 배포 성공 여부와 실제 접속 주소는 저장소의 Pages 설정과 Actions 결과에서 확인합니다.
 
-배포할 때 CSS 내용의 SHA-256 앞 12자리를 파일명에 붙이고 HTML 참조를 변경합니다. 예를 들어 `styles.3d3de8fbad7d.css`처럼 저장되어, CSS가 바뀌면 브라우저도 새 주소에서 불러옵니다. 로컬에서는 기존 `styles.css`를 그대로 사용합니다.
+배포할 때 CSS와 JavaScript 각각의 SHA-256 앞 12자리를 파일명에 붙이고 HTML 참조를 변경합니다. 예를 들어 `styles.3d3de8fbad7d.css`, `script.내용해시.js`처럼 저장되어, 파일 내용이 바뀌면 브라우저도 새 주소에서 불러옵니다. 이전 스크립트와 새 CSS가 캐시에 섞이는 것도 방지합니다. 로컬에서는 기존 `styles.css`, `script.js`를 그대로 사용합니다.
 
 설정은 [GitHub 공식 배포 안내](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)를 따릅니다. 무료 계정에서 GitHub Pages를 사용하는 경우 공개 저장소를 사용합니다.
 
@@ -91,6 +91,34 @@ APmall은 기존 사이트에 기재된 아모레몰 운영 사이트 주소를 
 - WCAG 2.2 AA를 목표로 구성했으며 실제 콘텐츠를 교체한 뒤에도 대비, 대체 텍스트, 링크 이름을 다시 확인해야 합니다.
 
 디자인 색상과 기본 간격은 `styles.css`의 `:root`에서 변경합니다. 인터랙션은 `script.js`에 모여 있습니다.
+
+### script.js 수정 안내
+
+시각 효과는 `styles.css` 상단의 `:root`에서, 화면 진입 감지 기준과 안내 문구는 `script.js` 상단의 `settings`에서 수정합니다. 기본 이동·확대·등장 간격은 기존과 같습니다.
+
+| 바꿀 내용 | 수정 위치 |
+| --- | --- |
+| 스크롤 시 이미지 이동 거리·확대 정도 | CSS `--project-image-shift`, `--project-image-zoom` |
+| 작업 설명의 등장 간격 | CSS `--work-detail-delay`, `--work-detail-max-delay` |
+| 띠 재생·일시정지 버튼 문구 | `settings.text.ribbonPlay`, `ribbonPause` |
+| 이메일 복사 성공·실패 안내 | `settings.text.copySuccess`, `copyFailure` |
+
+예를 들어 `--project-image-shift: 28px`은 최대 28px 이동을 뜻하고, `--project-image-zoom: 0.06`은 최대 1.06배 확대를 뜻합니다. 작업 설명의 등장 지연은 CSS의 자식 순서와 `min()`으로 계산하며, 기본값은 0 / 55 / 110 / 165ms입니다. 등장 효과의 속도와 띠가 흐르는 속도도 `styles.css`에서 수정합니다.
+
+파일 상단 실행 목록의 함수 이름으로 해당 기능을 찾을 수 있습니다.
+
+- `initYear()`: 푸터 연도 표시.
+- `initCareerTabs()`: 경력 탭 생성·선택·키보드 이동.
+- `initRibbon()`: 띠 재생 버튼의 선택 상태와 접근성 안내 문구.
+- `initEntranceEffects()`: 화면 진입을 감지해 등장 효과를 한 번만 실행.
+- `initPageScroll()`: 헤더 여백, 현재 메뉴, 프로젝트 스크롤 효과.
+- `initEmailCopy()`: 이메일 링크와 복사·결과 안내.
+
+이메일은 기존처럼 `index.html`의 `data-email`에서 읽습니다. 탭의 연도와 프로젝트 목록도 HTML에서 수정하면 자동 반영됩니다. `observeEntrance()`는 두 등장 효과가 함께 사용하는 공통 처리입니다.
+
+CSS로 옮긴 부분은 이미지의 이동·확대 수식, 설명의 등장 간격, 움직임 줄이기 설정에 따른 띠의 정적 배치와 버튼 숨김입니다. 스크롤 시 자바스크립트는 프로젝트별 진행도 한 개만 CSS 변수로 전달합니다. 이미지의 이동 범위는 0~28px, 확대 범위는 1~1.06배를 유지합니다.
+
+탭의 방향키·포커스·ARIA 상태, 현재 메뉴 판단, 한 번만 실행하는 진입 감지, 확대 시 헤더 높이 측정, 이메일 복사·화면 낭독기 안내는 자바스크립트에 유지했습니다. 띠의 일시정지 상태도 버튼으로 바꾸고, 움직임 줄이기 설정에 따른 모양 전환은 CSS 미디어 쿼리에서 처리합니다.
 
 ### 디자인과 글꼴
 
